@@ -1,0 +1,9 @@
+name: docs-hub
+version: 0.1.0
+description: "Shared list of every doc, sheet, folder and link the bots make for Yuri. Any bot can add links with docs_hub_* tools; the desktop Docs page shows them all."
+author: Yuri Korolev
+license: MIT
+requires_hermes: ">=0.21"
+tags: [desktop, docs, links]
+provides_tools: [docs_hub_list, docs_hub_add, docs_hub_update, docs_hub_remove]
+provides_hooks: []

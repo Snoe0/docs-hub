@@ -1,0 +1,1 @@
+{ "name": "docs-hub", "label": "Docs Hub", "description": "Every doc, sheet and link the bots made for you", "icon": "FileText", "version": "0.1.0", "api": "plugin_api.py" }
