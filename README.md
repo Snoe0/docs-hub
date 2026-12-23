@@ -1,6 +1,6 @@
 # Docs Hub
 
-A Hermes plugin that keeps one shared list of every doc, sheet, Drive folder and link the bots make for Yuri.
+A Hermes plugin that keeps one shared list of every doc, sheet, Drive folder and link the bots make.
 
 - **Agent tools** (every profile that enables the plugin): `docs_hub_list`, `docs_hub_add` (upsert by URL), `docs_hub_update`, `docs_hub_remove`. The calling bot is recorded as the owner.
 - **Desktop page** (sidebar → Docs, or ⌘K "Open Docs Hub"): search, filter by mode/category, pin, edit, copy, remove, add links by hand.
